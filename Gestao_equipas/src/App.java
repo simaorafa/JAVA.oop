@@ -4,11 +4,11 @@ public class App {
     
         //System.out.println( ");
         
-        Viatura carro = new Viatura();
-        carro.setNumerorodas(4);
-        carro.setTipo("carro Desportivo");
-        carro.setMaxvelocity(120);
+        Cruzeiro carro = new Cruzeiro();
+        //carro.setNumerorodas(4);
+        //carro.setTipo("carro Desportivo");
+        //carro.setMaxvelocity(120);
 
-        carro.mostraInfo();
+        carro.mostraInfoCruzeiro();
     }
 }

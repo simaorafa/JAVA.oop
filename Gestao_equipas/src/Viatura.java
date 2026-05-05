@@ -39,6 +39,8 @@ public class Viatura {
         this.numerorodas = numerorodas;
 
     }
+
+    
         public Viatura(int maxvelocity, String tipo, int numerorodas, String matricula) {
         Maxvelocity = maxvelocity;
         this.tipo = tipo;
